@@ -1,0 +1,54 @@
+#EXTM3U
+#=== NHÓM 1: VTV & THIẾT YẾU ===
+#EXTINF:-1 tvg-id="VTV1" tvg-name="VTV1" group-title="VTV",VTV1
+https://vtv1-vtv-vnn.cdn.fptplay.net/playlist/vtv1_hls/playlist.m3u8
+#EXTINF:-1 tvg-id="VTV2" tvg-name="VTV2" group-title="VTV",VTV2
+https://vtv2-vtv-vnn.cdn.fptplay.net/playlist/vtv2_hls/playlist.m3u8
+#EXTINF:-1 tvg-id="VTV3" tvg-name="VTV3" group-title="VTV",VTV3
+https://vtv3-vtv-vnn.cdn.fptplay.net/playlist/vtv3_hls/playlist.m3u8
+#EXTINF:-1 tvg-id="VTV4" tvg-name="VTV4" group-title="VTV",VTV4
+https://vtv4-vtv-vnn.cdn.fptplay.net/playlist/vtv4_hls/playlist.m3u8
+#EXTINF:-1 tvg-id="VTV5" tvg-name="VTV5" group-title="VTV",VTV5
+https://vtv5-vtv-vnn.cdn.fptplay.net/playlist/vtv5_hls/playlist.m3u8
+#EXTINF:-1 tvg-id="VTVCanTho" tvg-name="VTV Cần Thơ" group-title="VTV",VTV Cần Thơ
+https://vtvcantho-vtv-vnn.cdn.fptplay.net/playlist/vtvcantho_hls/playlist.m3u8
+#EXTINF:-1 tvg-id="VTV7" tvg-name="VTV7" group-title="VTV",VTV7
+https://vtv7-vtv-vnn.cdn.fptplay.net/playlist/vtv7_hls/playlist.m3u8
+#EXTINF:-1 tvg-id="VTV8" tvg-name="VTV8" group-title="VTV",VTV8
+https://vtv8-vtv-vnn.cdn.fptplay.net/playlist/vtv8_hls/playlist.m3u8
+#EXTINF:-1 tvg-id="VTV9" tvg-name="VTV9" group-title="VTV",VTV9
+https://vtv9-vtv-vnn.cdn.fptplay.net/playlist/vtv9_hls/playlist.m3u8
+#EXTINF:-1 tvg-id="VTV5TNB" tvg-name="VTV5 Tây Nam Bộ" group-title="VTV",VTV5 Tây Nam Bộ
+https://vtv5taynambo-vtv-vnn.cdn.fptplay.net/playlist/vtv5taynambo_hls/playlist.m3u8
+#EXTINF:-1 tvg-id="VTV5TN" tvg-name="VTV5 Tây Nguyên" group-title="VTV",VTV5 Tây Nguyên
+https://vtv5taynguyen-vtv-vnn.cdn.fptplay.net/playlist/vtv5taynguyen_hls/playlist.m3u8
+#EXTINF:-1 tvg-id="VietnamToday" tvg-name="Vietnam Today" group-title="Thiết yếu",Vietnam Today
+https://vietnamtoday-vtv-vnn.cdn.fptplay.net/playlist/vietnamtoday_hls/playlist.m3u8
+
+#=== NHÓM 2: TRUYỀN HÌNH ĐỊA PHƯƠNG ===
+#EXTINF:-1 tvg-name="Hà Nội 1" group-title="Địa Phương",Hà Nội 1
+https://hanoitv1-vtv-vnn.cdn.fptplay.net/playlist/hanoi1_hls/playlist.m3u8
+#EXTINF:-1 tvg-name="Hà Nội 2" group-title="Địa Phương",Hà Nội 2
+https://hanoitv2-vtv-vnn.cdn.fptplay.net/playlist/hanoi2_hls/playlist.m3u8
+#EXTINF:-1 tvg-name="HTV7" group-title="Địa Phương",HTV7
+https://htv7-vtv-vnn.cdn.fptplay.net/playlist/htv7_hls/playlist.m3u8
+#EXTINF:-1 tvg-name="HTV9" group-title="Địa Phương",HTV9
+https://htv9-vtv-vnn.cdn.fptplay.net/playlist/htv9_hls/playlist.m3u8
+#EXTINF:-1 tvg-name="THVL1" group-title="Địa Phương",Vĩnh Long 1
+https://thvl1-vtv-vnn.cdn.fptplay.net/playlist/thvl1_hls/playlist.m3u8
+#EXTINF:-1 tvg-name="THVL2" group-title="Địa Phương",Vĩnh Long 2
+https://thvl2-vtv-vnn.cdn.fptplay.net/playlist/thvl2_hls/playlist.m3u8
+#EXTINF:-1 tvg-name="Đồng Nai 1" group-title="Địa Phương",Đồng Nai 1
+https://dongnai1-vtv-vnn.cdn.fptplay.net/playlist/dn1_hls/playlist.m3u8
+#EXTINF:-1 tvg-name="Long An" group-title="Địa Phương",Long An
+https://longan-vtv-vnn.cdn.fptplay.net/playlist/la34_hls/playlist.m3u8
+
+#=== NHÓM 3: KÊNH GIẢI TRÍ & TRẢ TIỀN (XẾP DƯỚI) ===
+#EXTINF:-1 tvg-name="HBO" group-title="Phim Truyện",HBO
+https://hbo-vtv-vnn.cdn.fptplay.net/playlist/hbo_hls/playlist.m3u8
+#EXTINF:-1 tvg-name="Cinemax" group-title="Phim Truyện",Cinemax
+https://cinemax-vtv-vnn.cdn.fptplay.net/playlist/cinemax_hls/playlist.m3u8
+#EXTINF:-1 tvg-name="Cartoon Network" group-title="Thiếu nhi",Cartoon Network
+https://cn-vtv-vnn.cdn.fptplay.net/playlist/cartoonnetwork_hls/playlist.m3u8
+#EXTINF:-1 tvg-name="FashionTV" group-title="Giải trí",FashionTV
+https://fashiontv-vtv-vnn.cdn.fptplay.net/playlist/fashiontv_hls/playlist.m3u8
